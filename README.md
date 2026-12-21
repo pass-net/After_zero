@@ -25,3 +25,13 @@
 - 安卓端先构建电脑端，再进入 `mobile071` 运行 `node mobile.cjs` 生成移动端页面并测试触控。Windows x64 上使用 JDK 17 和 Node.js 20，在该目录运行 `node deps.cjs` 获取构建依赖，然后运行 `build.cmd`。构建使用你自己的测试签名，无法覆盖安装其他签名的版本。不要发布私钥或密码。
 
 测试范围为逻辑模拟和 APK 签名检查，不等同于真机兼容性测试。
+
+<div align="center">
+
+### 如果世界能够重来，你还会遇见我吗？
+
+[![Play Online](https://img.shields.io/badge/▶_在线试玩-After_Zero-00BFFF?style=for-the-badge)](https://pass-net.github.io/After_zero/)
+
+[![Download](https://img.shields.io/badge/下载游戏-Releases-2EA44F?style=for-the-badge)](https://github.com/pass-net/After_zero/releases/latest)
+
+</div>
